@@ -1,0 +1,31 @@
+/* ===== Colour tokens ===== */
+:root { --teal:#0f766e; --teal-dark:#0b5a54; --sand:#f5f2ea; --ink:#1f2937; --card:#ffffff; }
+body.dark { --sand:#14201f; --ink:#e5e7eb; --card:#1d2f2d; }
+
+body { background: var(--sand); color: var(--ink); transition: background .3s; }
+.bg-teal { background: var(--teal); }
+.btn-teal { background: var(--teal); color:#fff; border:0; }
+.btn-teal:hover { background: var(--teal-dark); color:#fff; }
+
+/* ===== Hero ===== */
+.hero { background: var(--teal); color:#fff; padding: 4rem 0; }
+.hero-total { font-size: 2.75rem; font-weight: 700; }
+
+/* ===== Cards ===== */
+.card { background: var(--card); color: var(--ink); border: 0; }
+.expense-card { border-left: 5px solid var(--teal); transition: transform .2s; }
+.expense-card:hover { transform: translateY(-3px); }
+.expense-card.highlight { background: #fef3c7; color:#1f2937; }
+body.dark .form-control, body.dark .form-select { background:#243a38; color:#e5e7eb; border-color:#365452; }
+
+/* ===== Validation ===== */
+.is-invalid { border-color: #dc3545 !important; }
+
+/* ===== Footer ===== */
+.site-footer { background: var(--teal-dark); color:#fff; }
+
+/* ===== Responsive tweaks ===== */
+@media (max-width: 576px) {
+  .hero { padding: 2.5rem 0; }
+  .hero-total { font-size: 2rem; }
+}
